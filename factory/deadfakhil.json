@@ -1,0 +1,16 @@
+{
+	"name": "deadfakhil",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d55ee28c-4ba2-4220-8f30-004230baa31a",
+		"tenantId": "ffd33b94-addc-4e77-b250-7a9ad0e03cf6"
+	}
+}
