@@ -123,8 +123,6 @@ This repository contains an Azure Data Factory ARM-style export for source contr
 8. Create or import the referenced Databricks silver notebook.
 9. Update the notebook path in `pipeline/incremental_load.json`.
 
-> [!IMPORTANT]
-> The exported linked-service files contain environment-specific configuration and encrypted credential metadata. Recreate credentials through Azure Data Factory's authentication configuration rather than committing real secrets. Use managed identity or Azure Key Vault-backed secrets where possible.
 
 ## Running the Project
 
